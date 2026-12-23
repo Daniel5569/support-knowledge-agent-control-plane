@@ -4,9 +4,7 @@ Full technical text. The short version is in the [README](../README.md).
 
 [![CI](https://github.com/Daniel5569/support-knowledge-agent-control-plane/actions/workflows/ci.yml/badge.svg)](https://github.com/Daniel5569/support-knowledge-agent-control-plane/actions/workflows/ci.yml)
 
-![Screenshot of an earlier version](screenshot.png)
-
-The screenshot shows an earlier version of the page, which still said "AI drafts". Today the page says "rule-based drafts": no AI model is used.
+![Support ticket queue, rule-based draft and policy decision](screenshot.png)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](../LICENSE)
 ![Node](https://img.shields.io/badge/node-%E2%89%A520-blue.svg)

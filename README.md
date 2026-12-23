@@ -2,6 +2,10 @@
 
 For each customer support message, this demo finds the related help articles, prepares a reply, and says whether a person must approve it before it goes out.
 
+![Support ticket queue with a rule-based draft, its cited articles and the policy decision](docs/screenshot.png)
+
+*The screen with the 5 sample messages. The reply comes from a template and fixed rules, and automatic sending is blocked.*
+
 This is a demonstration with 5 invented support messages and 6 invented help articles. There is no online demo.
 
 ## How it works
