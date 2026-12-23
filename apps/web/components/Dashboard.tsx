@@ -68,8 +68,8 @@ export default function Dashboard({ seedData }: { seedData: SeedData }) {
       <section className="workbench">
         <header className="topbar">
           <div>
-            <h1>Governed support agent queue</h1>
-            <p>Review cited AI drafts, policy decisions, stale knowledge, and approval actions from one operational surface.</p>
+            <h1>Governed support reply queue</h1>
+            <p>Review cited rule-based drafts, policy decisions, stale knowledge, and approval actions from one operational surface.</p>
           </div>
           <div className="summaryStrip" aria-label="Queue summary">
             <span><strong>{seedData.tickets.length}</strong> open tickets</span>
@@ -126,7 +126,7 @@ export default function Dashboard({ seedData }: { seedData: SeedData }) {
 
             <div className="draftBlock">
               <div className="draftHeader">
-                <span>Agent draft</span>
+                <span>Rule-based draft</span>
                 <ConfidenceBar value={selectedDraft.draft.confidence} />
               </div>
               <p>{selectedDraft.draft.responseText}</p>
